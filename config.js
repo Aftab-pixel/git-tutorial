@@ -1,2 +1,2 @@
 console.log('config.js');
-console.log('vsrsio1');
+console.log('version 3');
